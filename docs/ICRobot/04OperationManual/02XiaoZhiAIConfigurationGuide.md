@@ -50,7 +50,7 @@ _Note: If the device has already been configured with a network connection, but 
 ### Backend Registration
 | ![](img/X7.png) | ![](img/X8.png) |
 | --- | --- |
-|Register with your mobile phone number and verification code.  |  Open a browser and go to:<br/>🔗 [https://xiaozhi.me/](https://xiaozhi.me/)<br/>Click “Console” to enter the management dashboard.  |
+|Register with your mobile phone number and verification code. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |  Open a browser and go to:<br/>🔗 [https://xiaozhi.me/](https://xiaozhi.me/)<br/>Click “Console” to enter the management dashboard.  |
 | ![](img/X9.png) | ![](img/X10.png) |
 | Click “Add Device”  | Enter the Device Code announced by the robot, then click Confirm.<br/>If you did not note the Device Code, simply power off and restart the device — it will announce the code again upon startup. |
 | ![](img/X11.png) | ![](img/X12.png) |
