@@ -52,11 +52,9 @@ _Note: If the device has already been configured with a network connection, but 
 | --- | --- |
 |Register with your mobile phone number and verification code.  |  Open a browser and go to:<br/>🔗 [https://xiaozhi.me/](https://xiaozhi.me/)<br/>Click “Console” to enter the management dashboard.  |
 | ![](img/X9.png) | ![](img/X10.png) |
-| Click “Add Device”  | Enter the Device Code announced by the robot, then click Confirm.
-If you did not note the Device Code, simply power off and restart the device — it will announce the code again upon startup. |
+| Click “Add Device”  | Enter the Device Code announced by the robot, then click Confirm.<br/>If you did not note the Device Code, simply power off and restart the device — it will announce the code again upon startup. |
 | ![](img/X11.png) | ![](img/X12.png) |
-| Select “Open Source Version” | The tag position changes from 0 to 1, indicating that a device has been successfully bound.<br/>
-Select the "Configure" option for this agent to change settings for the role's voice and language.<br/>Note: If the device has already been bound by a user and you want to change the bound user, <br/>please first unbind the device in the currently bound user's account. |
+| Select “Open Source Version” | The tag position changes from 0 to 1, indicating that a device has been successfully bound.<br/>Select the "Configure" option for this agent to change settings for the role's voice and language.<br/>Note: If the device has already been bound by a user and you want to change the bound user, <br/>please first unbind the device in the currently bound user's account. |
 
 Note: If you need to unbind the device, please log in to https://xiaozhi.me/, find the location indicated in the image below, and you can unbind it.
 | ![](img/X13.png) | ![](img/X14.png) |
