@@ -50,11 +50,20 @@ _Note: If the device has already been configured with a network connection, but 
 ### Backend Registration
 | ![](img/X7.png) | ![](img/X8.png) |
 | --- | --- |
-| Open a browser and go to:<br/>🔗 [https://xiaozhi.me/](https://xiaozhi.me/)<br/>Click “Console” to enter the management dashboard. | Register with your mobile phone number and verification code.    |
+|Register with your mobile phone number and verification code.  |  Open a browser and go to:<br/>🔗 [https://xiaozhi.me/](https://xiaozhi.me/)<br/>Click “Console” to enter the management dashboard.  |
 | ![](img/X9.png) | ![](img/X10.png) |
-| Select “Open Source Version” | Click “Add Device” |
+| Click “Add Device”  | Enter the Device Code announced by the robot, then click Confirm.
+If you did not note the Device Code, simply power off and restart the device — it will announce the code again upon startup. |
 | ![](img/X11.png) | ![](img/X12.png) |
-| Enter the Device Code announced by the robot, then click Confirm.<br/>If you did not note the Device Code, simply power off and restart the device — it will announce the code again upon startup. | Once the confirmation screen appears, your XiaoZhi AI setup is complete.<br/>Note:<br/>If the device is already bound to an existing user account and you wish to bind it to a new account, please first remove the device from the original account before proceeding. |
+| Select “Open Source Version” | The tag position changes from 0 to 1, indicating that a device has been successfully bound.
+Select the "Configure" option for this agent to change settings for the role's voice and language.
+Note: If the device has already been bound by a user and you want to change the bound user, please first unbind the device in the currently bound user's account. |
+
+Note: If you need to unbind the device, please log in to https://xiaozhi.me/, find the location indicated in the image below, and you can unbind it.
+| ![](img/X13.png) | ![](img/X14.png) |
+| --- | --- |
+| ![](img/X15.png) | ![](img/X16.png) |
+
 
 
 
